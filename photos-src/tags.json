@@ -1,0 +1,61 @@
+{
+  "_help": "type: wedding | mitzvah | concept. event: a key from src/data/content.ts → events. topics: keys from content.ts → topics. Edit freely, then run: npm run photos",
+  "wedding-01": { "type": "wedding", "event": "autumn", "topics": ["flowers"] },
+  "wedding-02": { "type": "wedding", "event": "autumn", "topics": ["flowers", "details"] },
+  "wedding-14": { "type": "wedding", "event": "autumn", "topics": ["ceremony"] },
+  "wedding-15": { "type": "wedding", "event": "autumn", "topics": ["details"] },
+  "wedding-16": { "type": "wedding", "event": "autumn", "topics": ["ceremony", "outdoor"] },
+  "wedding-17": { "type": "wedding", "event": "autumn", "topics": ["flowers"] },
+  "wedding-18": { "type": "wedding", "event": "autumn", "topics": ["tables", "outdoor"] },
+  "wedding-19": { "type": "wedding", "event": "autumn", "topics": ["flowers", "details"] },
+
+  "wedding-04": { "type": "wedding", "event": "evening", "topics": ["details"] },
+  "wedding-05": { "type": "wedding", "event": "evening", "topics": ["night", "tables"] },
+  "wedding-11": { "type": "wedding", "event": "evening", "topics": ["ceremony", "flowers"] },
+
+  "wedding-03": { "type": "wedding", "event": "more", "topics": ["ceremony", "flowers"] },
+  "wedding-06": { "type": "wedding", "event": "more", "topics": ["tables", "night"] },
+  "wedding-07": { "type": "wedding", "event": "more", "topics": ["details"] },
+  "wedding-08": { "type": "wedding", "event": "more", "topics": ["ceremony", "outdoor"] },
+  "wedding-09": { "type": "wedding", "event": "more", "topics": ["ceremony", "outdoor"] },
+  "wedding-10": { "type": "wedding", "event": "more", "topics": ["food", "outdoor"] },
+  "wedding-12": { "type": "wedding", "event": "more", "topics": ["night", "tables"] },
+  "wedding-13": { "type": "wedding", "event": "more", "topics": ["night", "tables"] },
+
+  "mitzvah-01": { "type": "mitzvah", "event": "pink", "topics": ["details"] },
+  "mitzvah-02": { "type": "mitzvah", "event": "pink", "topics": ["details"] },
+
+  "mitzvah-03": { "type": "mitzvah", "event": "green", "topics": ["details"] },
+  "mitzvah-04": { "type": "mitzvah", "event": "green", "topics": ["tables", "flowers"] },
+  "mitzvah-05": { "type": "mitzvah", "event": "green", "topics": ["flowers"] },
+  "mitzvah-06": { "type": "mitzvah", "event": "green", "topics": ["tables"] },
+
+  "mitzvah-08": { "type": "mitzvah", "event": "sea-mitzvah", "topics": ["outdoor", "details"] },
+  "mitzvah-09": { "type": "mitzvah", "event": "sea-mitzvah", "topics": ["outdoor", "details"] },
+
+  "mitzvah-00": { "type": "mitzvah", "event": "more", "topics": ["flowers"] },
+  "mitzvah-07": { "type": "mitzvah", "event": "more", "topics": ["food", "details"] },
+  "mitzvah-10": { "type": "mitzvah", "event": "more", "topics": ["tables", "night"] },
+  "mitzvah-11": { "type": "mitzvah", "event": "more", "topics": ["flowers", "food"] },
+  "mitzvah-12": { "type": "mitzvah", "event": "more", "topics": ["details"] },
+  "mitzvah-13": { "type": "mitzvah", "event": "more", "topics": ["details"] },
+
+  "concept-09": { "type": "concept", "event": "tropical", "topics": ["outdoor", "details"] },
+  "concept-10": { "type": "concept", "event": "tropical", "topics": ["outdoor"] },
+  "concept-11": { "type": "concept", "event": "tropical", "topics": ["outdoor", "flowers"] },
+
+  "concept-06": { "type": "concept", "event": "seaside", "topics": ["tables"] },
+  "concept-07": { "type": "concept", "event": "seaside", "topics": ["outdoor"] },
+
+  "concept-12": { "type": "concept", "event": "birthday", "topics": ["flowers", "tables"] },
+  "concept-13": { "type": "concept", "event": "birthday", "topics": ["flowers", "food"] },
+
+  "concept-05": { "type": "concept", "event": "henna", "topics": ["food"] },
+  "concept-08": { "type": "concept", "event": "engagement", "topics": ["food"] },
+
+  "concept-00": { "type": "concept", "event": "more", "topics": ["food"] },
+  "concept-01": { "type": "concept", "event": "more", "topics": ["night"] },
+  "concept-02": { "type": "concept", "event": "more", "topics": ["tables"] },
+  "concept-03": { "type": "concept", "event": "more", "topics": ["food"] },
+  "concept-04": { "type": "concept", "event": "more", "topics": ["night"] }
+}

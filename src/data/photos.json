@@ -1,0 +1,965 @@
+[
+ {
+  "id": "concept-00",
+  "type": "concept",
+  "event": "more",
+  "topics": [
+   "food"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.00167,
+   0.88198,
+   0.13951,
+   0.09291
+  ],
+  "color": "#606480",
+  "hue": 0.644,
+  "sat": 0.225,
+  "light": 0.426
+ },
+ {
+  "id": "concept-01",
+  "type": "concept",
+  "event": "more",
+  "topics": [
+   "night"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.14453,
+   0.88198,
+   0.13951,
+   0.09291
+  ],
+  "color": "#6a5f46",
+  "hue": 0.111,
+  "sat": 0.112,
+  "light": 0.232
+ },
+ {
+  "id": "concept-02",
+  "type": "concept",
+  "event": "more",
+  "topics": [
+   "tables"
+  ],
+  "w": 960,
+  "h": 538,
+  "rect": [
+   0.28739,
+   0.88951,
+   0.13951,
+   0.07813
+  ],
+  "color": "#64555c",
+  "hue": 0.968,
+  "sat": 0.112,
+  "light": 0.425
+ },
+ {
+  "id": "concept-03",
+  "type": "concept",
+  "event": "more",
+  "topics": [
+   "food"
+  ],
+  "w": 960,
+  "h": 1440,
+  "rect": [
+   0.45368,
+   0.85882,
+   0.09291,
+   0.13951
+  ],
+  "color": "#ce873c",
+  "hue": 0.085,
+  "sat": 0.456,
+  "light": 0.531
+ },
+ {
+  "id": "concept-04",
+  "type": "concept",
+  "event": "more",
+  "topics": [
+   "night"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.5731,
+   0.88198,
+   0.13951,
+   0.09291
+  ],
+  "color": "#5c5c5c",
+  "hue": 0,
+  "sat": 0,
+  "light": 0.361
+ },
+ {
+  "id": "concept-05",
+  "type": "concept",
+  "event": "henna",
+  "topics": [
+   "food"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.71596,
+   0.88198,
+   0.13951,
+   0.09291
+  ],
+  "color": "#765d2e",
+  "hue": 0.108,
+  "sat": 0.221,
+  "light": 0.314
+ },
+ {
+  "id": "concept-06",
+  "type": "concept",
+  "event": "seaside",
+  "topics": [
+   "tables"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.85882,
+   0.88198,
+   0.13951,
+   0.09291
+  ],
+  "color": "#929392",
+  "hue": 0.575,
+  "sat": 0.065,
+  "light": 0.594
+ },
+ {
+  "id": "concept-07",
+  "type": "concept",
+  "event": "seaside",
+  "topics": [
+   "outdoor"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.00167,
+   0.73912,
+   0.13951,
+   0.09291
+  ],
+  "color": "#bcbcbd",
+  "hue": 0.117,
+  "sat": 0.026,
+  "light": 0.765
+ },
+ {
+  "id": "concept-08",
+  "type": "concept",
+  "event": "engagement",
+  "topics": [
+   "food"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.14453,
+   0.73912,
+   0.13951,
+   0.09291
+  ],
+  "color": "#4f884d",
+  "hue": 0.277,
+  "sat": 0.475,
+  "light": 0.342
+ },
+ {
+  "id": "concept-09",
+  "type": "concept",
+  "event": "tropical",
+  "topics": [
+   "outdoor",
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.28739,
+   0.73912,
+   0.13951,
+   0.09291
+  ],
+  "color": "#607c63",
+  "hue": 0.327,
+  "sat": 0.174,
+  "light": 0.384
+ },
+ {
+  "id": "concept-10",
+  "type": "concept",
+  "event": "tropical",
+  "topics": [
+   "outdoor"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.43025,
+   0.73912,
+   0.13951,
+   0.09291
+  ],
+  "color": "#917863",
+  "hue": 0.081,
+  "sat": 0.174,
+  "light": 0.441
+ },
+ {
+  "id": "concept-11",
+  "type": "concept",
+  "event": "tropical",
+  "topics": [
+   "outdoor",
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 1920,
+  "rect": [
+   0.59654,
+   0.71596,
+   0.09291,
+   0.13951
+  ],
+  "color": "#8d835f",
+  "hue": 0.163,
+  "sat": 0.139,
+  "light": 0.596
+ },
+ {
+  "id": "concept-12",
+  "type": "concept",
+  "event": "birthday",
+  "topics": [
+   "flowers",
+   "tables"
+  ],
+  "w": 1280,
+  "h": 1920,
+  "rect": [
+   0.7394,
+   0.71596,
+   0.09291,
+   0.13951
+  ],
+  "color": "#9f6e36",
+  "hue": 0.088,
+  "sat": 0.233,
+  "light": 0.506
+ },
+ {
+  "id": "concept-13",
+  "type": "concept",
+  "event": "birthday",
+  "topics": [
+   "flowers",
+   "food"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.85882,
+   0.73912,
+   0.13951,
+   0.09291
+  ],
+  "color": "#9e6b36",
+  "hue": 0.086,
+  "sat": 0.226,
+  "light": 0.507
+ },
+ {
+  "id": "mitzvah-00",
+  "type": "mitzvah",
+  "event": "more",
+  "topics": [
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.00167,
+   0.59626,
+   0.13951,
+   0.09291
+  ],
+  "color": "#b0b5b9",
+  "hue": 0.587,
+  "sat": 0.136,
+  "light": 0.735
+ },
+ {
+  "id": "mitzvah-01",
+  "type": "mitzvah",
+  "event": "pink",
+  "topics": [
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.14453,
+   0.59626,
+   0.13951,
+   0.09291
+  ],
+  "color": "#c4afba",
+  "hue": 0.904,
+  "sat": 0.057,
+  "light": 0.725
+ },
+ {
+  "id": "mitzvah-02",
+  "type": "mitzvah",
+  "event": "pink",
+  "topics": [
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.28739,
+   0.59626,
+   0.13951,
+   0.09291
+  ],
+  "color": "#de8db0",
+  "hue": 0.928,
+  "sat": 0.182,
+  "light": 0.717
+ },
+ {
+  "id": "mitzvah-03",
+  "type": "mitzvah",
+  "event": "green",
+  "topics": [
+   "details"
+  ],
+  "w": 1280,
+  "h": 854,
+  "rect": [
+   0.43025,
+   0.59626,
+   0.13951,
+   0.09319
+  ],
+  "color": "#937c5f",
+  "hue": 0.09,
+  "sat": 0.178,
+  "light": 0.43
+ },
+ {
+  "id": "mitzvah-04",
+  "type": "mitzvah",
+  "event": "green",
+  "topics": [
+   "tables",
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.5731,
+   0.59626,
+   0.13951,
+   0.09291
+  ],
+  "color": "#a29a6e",
+  "hue": 0.138,
+  "sat": 0.189,
+  "light": 0.579
+ },
+ {
+  "id": "mitzvah-05",
+  "type": "mitzvah",
+  "event": "green",
+  "topics": [
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.71596,
+   0.59626,
+   0.13951,
+   0.09291
+  ],
+  "color": "#b3a08e",
+  "hue": 0.098,
+  "sat": 0.072,
+  "light": 0.791
+ },
+ {
+  "id": "mitzvah-06",
+  "type": "mitzvah",
+  "event": "green",
+  "topics": [
+   "tables"
+  ],
+  "w": 1280,
+  "h": 854,
+  "rect": [
+   0.85882,
+   0.59626,
+   0.13951,
+   0.09319
+  ],
+  "color": "#979077",
+  "hue": 0.127,
+  "sat": 0.093,
+  "light": 0.571
+ },
+ {
+  "id": "mitzvah-07",
+  "type": "mitzvah",
+  "event": "more",
+  "topics": [
+   "food",
+   "details"
+  ],
+  "w": 1334,
+  "h": 890,
+  "rect": [
+   0.00167,
+   0.4534,
+   0.13951,
+   0.09319
+  ],
+  "color": "#bea98d",
+  "hue": 0.085,
+  "sat": 0.153,
+  "light": 0.694
+ },
+ {
+  "id": "mitzvah-08",
+  "type": "mitzvah",
+  "event": "sea-mitzvah",
+  "topics": [
+   "outdoor",
+   "details"
+  ],
+  "w": 1200,
+  "h": 1600,
+  "rect": [
+   0.16211,
+   0.43025,
+   0.10463,
+   0.13951
+  ],
+  "color": "#85958f",
+  "hue": 0.317,
+  "sat": 0.165,
+  "light": 0.5
+ },
+ {
+  "id": "mitzvah-09",
+  "type": "mitzvah",
+  "event": "sea-mitzvah",
+  "topics": [
+   "outdoor",
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.28739,
+   0.4534,
+   0.13951,
+   0.09291
+  ],
+  "color": "#e0bab4",
+  "hue": 0.026,
+  "sat": 0.1,
+  "light": 0.872
+ },
+ {
+  "id": "mitzvah-10",
+  "type": "mitzvah",
+  "event": "more",
+  "topics": [
+   "tables",
+   "night"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.43025,
+   0.4534,
+   0.13951,
+   0.09291
+  ],
+  "color": "#825e4b",
+  "hue": 0.05,
+  "sat": 0.177,
+  "light": 0.347
+ },
+ {
+  "id": "mitzvah-11",
+  "type": "mitzvah",
+  "event": "more",
+  "topics": [
+   "flowers",
+   "food"
+  ],
+  "w": 1280,
+  "h": 1920,
+  "rect": [
+   0.59654,
+   0.43025,
+   0.09291,
+   0.13951
+  ],
+  "color": "#925a78",
+  "hue": 0.933,
+  "sat": 0.308,
+  "light": 0.44
+ },
+ {
+  "id": "mitzvah-12",
+  "type": "mitzvah",
+  "event": "more",
+  "topics": [
+   "details"
+  ],
+  "w": 644,
+  "h": 960,
+  "rect": [
+   0.73912,
+   0.43025,
+   0.09347,
+   0.13951
+  ],
+  "color": "#c0bcb1",
+  "hue": 0.101,
+  "sat": 0.04,
+  "light": 0.773
+ },
+ {
+  "id": "mitzvah-13",
+  "type": "mitzvah",
+  "event": "more",
+  "topics": [
+   "details"
+  ],
+  "w": 960,
+  "h": 640,
+  "rect": [
+   0.85882,
+   0.4534,
+   0.13951,
+   0.09291
+  ],
+  "color": "#c7aaba",
+  "hue": 0.856,
+  "sat": 0.11,
+  "light": 0.737
+ },
+ {
+  "id": "wedding-01",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.00167,
+   0.31055,
+   0.13951,
+   0.09291
+  ],
+  "color": "#817560",
+  "hue": 0.101,
+  "sat": 0.296,
+  "light": 0.463
+ },
+ {
+  "id": "wedding-02",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "flowers",
+   "details"
+  ],
+  "w": 1280,
+  "h": 1920,
+  "rect": [
+   0.16797,
+   0.28739,
+   0.09291,
+   0.13951
+  ],
+  "color": "#9d7152",
+  "hue": 0.065,
+  "sat": 0.247,
+  "light": 0.479
+ },
+ {
+  "id": "wedding-03",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "ceremony",
+   "flowers"
+  ],
+  "w": 355,
+  "h": 355,
+  "rect": [
+   0.28739,
+   0.28739,
+   0.13951,
+   0.13951
+  ],
+  "color": "#9fb5dc",
+  "hue": 0.607,
+  "sat": 0.246,
+  "light": 0.718
+ },
+ {
+  "id": "wedding-04",
+  "type": "wedding",
+  "event": "evening",
+  "topics": [
+   "details"
+  ],
+  "w": 1280,
+  "h": 852,
+  "rect": [
+   0.43025,
+   0.31055,
+   0.13951,
+   0.09291
+  ],
+  "color": "#d0bba3",
+  "hue": 0.091,
+  "sat": 0.16,
+  "light": 0.755
+ },
+ {
+  "id": "wedding-05",
+  "type": "wedding",
+  "event": "evening",
+  "topics": [
+   "night",
+   "tables"
+  ],
+  "w": 1280,
+  "h": 852,
+  "rect": [
+   0.5731,
+   0.31055,
+   0.13951,
+   0.09291
+  ],
+  "color": "#64535e",
+  "hue": 0.967,
+  "sat": 0.099,
+  "light": 0.308
+ },
+ {
+  "id": "wedding-06",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "tables",
+   "night"
+  ],
+  "w": 1280,
+  "h": 854,
+  "rect": [
+   0.71596,
+   0.31055,
+   0.13951,
+   0.09319
+  ],
+  "color": "#524e9f",
+  "hue": 0.681,
+  "sat": 0.151,
+  "light": 0.39
+ },
+ {
+  "id": "wedding-07",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.85882,
+   0.31055,
+   0.13951,
+   0.09291
+  ],
+  "color": "#58565f",
+  "hue": 0.682,
+  "sat": 0.084,
+  "light": 0.32
+ },
+ {
+  "id": "wedding-08",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "ceremony",
+   "outdoor"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.00167,
+   0.16769,
+   0.13951,
+   0.09291
+  ],
+  "color": "#919581",
+  "hue": 0.232,
+  "sat": 0.1,
+  "light": 0.581
+ },
+ {
+  "id": "wedding-09",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "ceremony",
+   "outdoor"
+  ],
+  "w": 1200,
+  "h": 800,
+  "rect": [
+   0.14453,
+   0.16769,
+   0.13951,
+   0.09291
+  ],
+  "color": "#827366",
+  "hue": 0.086,
+  "sat": 0.105,
+  "light": 0.581
+ },
+ {
+  "id": "wedding-10",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "food",
+   "outdoor"
+  ],
+  "w": 1000,
+  "h": 1500,
+  "rect": [
+   0.31083,
+   0.14453,
+   0.09291,
+   0.13951
+  ],
+  "color": "#9ea545",
+  "hue": 0.192,
+  "sat": 0.198,
+  "light": 0.543
+ },
+ {
+  "id": "wedding-11",
+  "type": "wedding",
+  "event": "evening",
+  "topics": [
+   "ceremony",
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 852,
+  "rect": [
+   0.43025,
+   0.16769,
+   0.13951,
+   0.09291
+  ],
+  "color": "#b7b1aa",
+  "hue": 0.031,
+  "sat": 0.068,
+  "light": 0.721
+ },
+ {
+  "id": "wedding-12",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "night",
+   "tables"
+  ],
+  "w": 1500,
+  "h": 1000,
+  "rect": [
+   0.5731,
+   0.16769,
+   0.13951,
+   0.09291
+  ],
+  "color": "#666065",
+  "hue": 0.785,
+  "sat": 0.073,
+  "light": 0.327
+ },
+ {
+  "id": "wedding-13",
+  "type": "wedding",
+  "event": "more",
+  "topics": [
+   "night",
+   "tables"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.71596,
+   0.16769,
+   0.13951,
+   0.09291
+  ],
+  "color": "#9b735e",
+  "hue": 0.06,
+  "sat": 0.213,
+  "light": 0.499
+ },
+ {
+  "id": "wedding-14",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "ceremony"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.85882,
+   0.16769,
+   0.13951,
+   0.09291
+  ],
+  "color": "#b99c4e",
+  "hue": 0.118,
+  "sat": 0.289,
+  "light": 0.561
+ },
+ {
+  "id": "wedding-15",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.00167,
+   0.02483,
+   0.13951,
+   0.09291
+  ],
+  "color": "#9e8c73",
+  "hue": 0.067,
+  "sat": 0.06,
+  "light": 0.413
+ },
+ {
+  "id": "wedding-16",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "ceremony",
+   "outdoor"
+  ],
+  "w": 1280,
+  "h": 1925,
+  "rect": [
+   0.16797,
+   0.00167,
+   0.09263,
+   0.13951
+  ],
+  "color": "#785e27",
+  "hue": 0.113,
+  "sat": 0.251,
+  "light": 0.321
+ },
+ {
+  "id": "wedding-17",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "flowers"
+  ],
+  "w": 1280,
+  "h": 1920,
+  "rect": [
+   0.31083,
+   0.00167,
+   0.09291,
+   0.13951
+  ],
+  "color": "#9e924b",
+  "hue": 0.142,
+  "sat": 0.27,
+  "light": 0.485
+ },
+ {
+  "id": "wedding-18",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "tables",
+   "outdoor"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.43025,
+   0.02483,
+   0.13951,
+   0.09291
+  ],
+  "color": "#81715d",
+  "hue": 0.084,
+  "sat": 0.131,
+  "light": 0.427
+ },
+ {
+  "id": "wedding-19",
+  "type": "wedding",
+  "event": "autumn",
+  "topics": [
+   "flowers",
+   "details"
+  ],
+  "w": 1280,
+  "h": 853,
+  "rect": [
+   0.5731,
+   0.02483,
+   0.13951,
+   0.09291
+  ],
+  "color": "#988256",
+  "hue": 0.109,
+  "sat": 0.215,
+  "light": 0.487
+ }
+]
