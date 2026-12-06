@@ -107,7 +107,7 @@ export function archiveLayout(groups: Group[], photos: Photo[], c: Ctx) {
   let cursor = 0
   groups.forEach((g) => {
     const m = g.items.length
-    const rows = Math.min(c.mobile ? 5 : 4, Math.max(1, Math.ceil(Math.sqrt(m))))
+    const rows = Math.min(c.mobile ? 4 : 3, Math.max(1, Math.ceil(Math.sqrt(m))))
     const cols = Math.ceil(m / rows)
     const realRows = Math.ceil(m / cols)
     const grow = m <= 2 ? 1.3 : m <= 4 ? 1.12 : 1
