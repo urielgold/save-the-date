@@ -40,13 +40,11 @@ app.post('/api/contact', async (req, res) => {
     name: clean(b.name, 120),
     email: clean(b.email, 160),
     phone: clean(b.phone, 40),
-    type: clean(b.type, 60),
+    service: clean(b.service, 60),
     date: clean(b.date, 60),
-    guests: clean(b.guests, 10),
     message: clean(b.message, 4000),
-    lang: clean(b.lang, 4),
   }
-  if (!msg.name || !/^\S+@\S+\.\S+$/.test(msg.email)) return res.status(400).json({ ok: false, error: 'invalid' })
+  if (!/^\S+@\S+\.\S+$/.test(msg.email)) return res.status(400).json({ ok: false, error: 'invalid' })
 
   const text = Object.entries(msg).map(([k, v]) => `${k}: ${v}`).join('\n')
   try {
@@ -55,7 +53,7 @@ app.post('/api/contact', async (req, res) => {
         from: process.env.MAIL_FROM || process.env.SMTP_USER,
         to: process.env.MAIL_TO || 'Davina@savethedate-israel.com',
         replyTo: msg.email,
-        subject: `New enquiry · ${msg.type} · ${msg.name}`,
+        subject: `Website enquiry · ${msg.service || 'contact'} · ${msg.name}`,
         text,
       })
     } else {

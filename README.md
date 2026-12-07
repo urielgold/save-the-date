@@ -1,33 +1,29 @@
 # Save the Date · by Davina
 
-אתר תדמית שהוא **עולם תלת־ממדי אחד של תמונות**. הגלילה היא מסע: טסים דרך מנהרת זיכרונות, עוברים ליד גלובוס של רגעים ופנורמה מסתובבת, נכנסים לארכיון שבו המבקר בוחר איך לסדר את התמונות (לפי **אירוע / נושא / סוג / צבע**), ומסיימים בערימת תמונות מודפסות ליד כרטיס יצירת הקשר.
+The savethedate-israel.com site rebuilt in React, keeping the original design, text, menu and URLs. The upgrade: smoother motion and a much richer photo gallery.
+
+## What's new compared to the original
+- **3D gallery wall (WebGL, three.js):** two rows of photos glide along a curved wall on the home page and the gallery page. It moves on its own, speeds up as you scroll, pauses on hover, and opens a photo on click. Dragging is optional. All the photos sit in one texture, so the wall renders in a single draw call, and it only loads when you get near it.
+- **Full albums** at `/weddings`, `/bar-bat-mitsva` and `/concept-event` (all 220 photos from the original site). Justified rows that keep each photo's proportions, photos that unveil as you scroll, "View more" loads 24 at a time, and the category tabs animate between layouts.
+- **Viewer:** opens from the photo you clicked, with swipe, keyboard, zoom, slideshow and a thumbnail strip.
+- **Motion:** gold dust around the hero logo, page transitions, scroll reveals, and parallax on the header images. Page length is unchanged: no scroll-jacking.
+- **Blog posts included** with their original text, at the original addresses (`/things-to-know`, etc.).
 
 ## Stack
-- **React 19 + Vite + TypeScript**
-- **three.js + @react-three/fiber**: קנבס קבוע אחד מאחורי כל האתר
-- **GSAP** (ScrollTrigger, SplitText) ו-**Lenis** לגלילה חלקה
-- **zustand** למצב משותף בין ה-DOM לסצנה
-- **Node + Express** (+nodemailer) לטופס יצירת הקשר
+React 19 + Vite + TypeScript · GSAP (ScrollTrigger, Flip) · Lenis · three.js + @react-three/fiber (loaded only for the gallery wall) · zustand · Vercel function `api/contact.js` (or `server/index.js` with Express).
 
-## איך זה עובד
-- **קריאת ציור אחת לכל התמונות:** כל התמונות ארוזות ב-atlas אחד (`public/atlas`), ומצוירות כ-`InstancedMesh` אחד עם shader משלנו: פינות מעוגלות, ערפל עומק, התכופפות לפי מהירות הגלילה, ומסגרת נייר "מודפסת" בסצנת יצירת הקשר.
-- **תצורות (`src/world/layouts.ts`):** כל סצנה היא פונקציה טהורה, אינדקס → מיקום. כל תמונה "נמשכת" אל היעד שלה במהירות קצת שונה, כך שכל מעבר הוא מורפינג אורגני.
-- **במאי הסצנות (`src/components/Scroll.tsx`):** כל `<section data-scene>` מודיע לעולם איזו תצורה להציג ובאיזה שלב של הפרק הקורא נמצא.
-- במובייל נטען atlas קטן יותר, עם פחות חלקיקים ורזולוציה נמוכה יותר.
-
-## הרצה
+## Running it
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run server     # API לטופס (פורט 3001), בטרמינל נוסף
-npm run build && npm start
+npm run dev
+npm run build
 ```
-לשליחת מיילים מהטופס מגדירים `SMTP_HOST, SMTP_PORT, SMTP_SECURE, SMTP_USER, SMTP_PASS, MAIL_FROM, MAIL_TO`. בלי הגדרות, ההודעות נרשמות בלוג.
+The contact forms send email once you set these Vercel environment variables: `SMTP_HOST, SMTP_PORT, SMTP_SECURE, SMTP_USER, SMTP_PASS, MAIL_FROM, MAIL_TO`.
 
-## תמונות וקטלוג
-1. שימו את התמונות ב-`photos-src/` (שם הקובץ = מזהה, למשל `wedding-21.jpg`).
-2. תייגו כל תמונה ב-`photos-src/tags.json`: `type`, `event`, `topics`.
-3. שמות האירועים והנושאים (בעברית ובאנגלית) מוגדרים ב-`src/data/content.ts` (`events`, `topics`).
-4. `npm run photos` בונה את ה-atlas, את התמונות המלאות ואת `src/data/photos.json`, כולל הצבע הדומיננטי של כל תמונה לסידור לפי צבע.
-
-> התמונות הנוכחיות זמניות, מהאתר הקיים. שמות האירועים תיאוריים, בלי שמות לקוחות, ומיועדים להחלפה.
+## Photos
+Original photos go in `photos-src/` (`wedding-001.jpg`, `mitzvah-…`, `concept-…`) and site images in `site-src/`. Neither folder is in git. Then run:
+```bash
+npm run photos
+```
+This creates `public/photos` (lightbox size + thumbnails), the atlas for the 3D wall, and `src/data/photos.json`.
+All site text lives in `src/data/content.ts`; blog posts are in `src/data/posts.json`.

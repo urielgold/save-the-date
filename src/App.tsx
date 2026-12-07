@@ -1,46 +1,71 @@
-import { lazy, Suspense, useEffect } from 'react'
-import { useStore } from './store'
-import { dict } from './data/content'
-import Scroll from './components/Scroll'
-import Preloader from './components/Preloader'
-import Nav from './components/Nav'
-import Cursor from './components/Cursor'
-import Intro from './components/Intro'
-import About from './components/About'
-import Services from './components/Services'
-import Archive from './components/Archive'
-import Contact from './components/Contact'
+import { useEffect } from 'react'
+import { Router, useRoute } from './lib/router'
+import { scroll } from './lib/scroll'
+import { contact } from './data/content'
+import { posts } from './data/photos'
+import Header from './components/Header'
 import Footer from './components/Footer'
+import Curtain from './components/Curtain'
 import Lightbox from './components/Lightbox'
+import { WhatsApp } from './components/Icons'
+import Home from './pages/Home'
+import About from './pages/About'
+import Services from './pages/Services'
+import Gallery from './pages/Gallery'
+import Category from './pages/Category'
+import Blog from './pages/Blog'
+import Post from './pages/Post'
+import Contact from './pages/Contact'
 
-const World = lazy(() => import('./world/World'))
+const titles: Record<string, string> = {
+  '/': 'Savethedate by Davina event planning in Israel',
+  '/about': 'About Us | Save The Date',
+  '/services': 'Our Services | Save The Date',
+  '/gallery': 'Gallery | Save The Date',
+  '/weddings': 'Weddings | Save The Date',
+  '/bar-bat-mitsva': 'bar-bat-mitsva | Save The Date',
+  '/concept-event': 'Concept Event | Save The Date',
+  '/blog': 'Blog | Save The Date',
+  '/contact': 'Contact Us | Save The Date',
+}
+
+function Page() {
+  const { loc } = useRoute()
+  const post = posts.find((p) => `/${p.slug.toLowerCase()}` === loc.path)
+  useEffect(() => {
+    document.title = post ? `${post.title} | Save The Date` : titles[loc.path] ?? titles['/']
+  }, [loc.path, post])
+
+  switch (loc.path) {
+    case '/': return <Home />
+    case '/about': return <About />
+    case '/services': return <Services />
+    case '/gallery': return <Gallery />
+    case '/weddings': return <Category cat="wedding" key="w" />
+    case '/bar-bat-mitsva': return <Category cat="mitzvah" key="m" />
+    case '/concept-event': return <Category cat="concept" key="c" />
+    case '/blog': return <Blog />
+    case '/contact': return <Contact />
+    default: return post ? <Post post={post} key={post.slug} /> : <Home />
+  }
+}
 
 export default function App() {
-  const lang = useStore((s) => s.lang)
-  useEffect(() => {
-    document.documentElement.lang = lang
-    document.documentElement.dir = dict[lang].dir
-  }, [lang])
-
+  useEffect(() => scroll.init(), [])
   return (
-    <Scroll>
-      <Suspense fallback={null}>
-        <World />
-      </Suspense>
-      <Preloader />
-      <Cursor />
-      <Nav />
-      <main className="chapters">
-        <Intro />
-        <About />
-        <Services />
-        <Archive />
-        <Contact />
-      </main>
+    <Router>
+      <Header />
+      <main><PageKeyed /></main>
       <Footer />
+      <a className="wa" href={contact.whatsapp} target="_blank" rel="noreferrer" aria-label="WhatsApp"><WhatsApp /></a>
       <Lightbox />
-      <div className="grain" aria-hidden />
-      <div className="vignette" aria-hidden />
-    </Scroll>
+      <Curtain />
+    </Router>
   )
+}
+
+// remount the page on route change so reveal animations start fresh
+function PageKeyed() {
+  const { loc } = useRoute()
+  return <Page key={loc.path} />
 }

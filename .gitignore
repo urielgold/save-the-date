@@ -25,3 +25,7 @@ dist-ssr
 
 # local
 .env
+
+# original photos (outputs in public/ are committed)
+photos-src
+site-src
